@@ -31,7 +31,7 @@
     {
       "name": "Màn Xe Athena Pro 60v",
       "subtitle": "dùng cho pin 60v màn athena pro",
-      "ranges": "0-10% → 1.4V hết pin | 11-25% → 1.5V pin sắp hết | 26-40% → 1.54V 1 vạch pin | 41-55% → 1.58V 2 vạch pin | 56-70% → 1.62V 3 vạch pin | 71-85% → 1.66V 4 vạch pin | 86-100% → 1.75V 5 vạch pin",
+      "ranges": "0-10% → 0.10V hết pin | 11-25% → 1.44V pin sắp hết | 26-40% → 1.47V 1 vạch pin | 41-60% → 1.50V 2 vạch pin | 61-80% → 1.53V 3 vạch pin | 81-100% → 1.56V 4 vạch pin",
       "entries": [
         {"s": 0,  "e": 10,  "v": 0.10},
         {"s": 11, "e": 25,  "v": 1.44},
