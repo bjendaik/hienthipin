@@ -29,6 +29,19 @@
       ]
     },
     {
+      "name": "Màn Xe Athena Pro 48v",
+      "subtitle": "dùng cho pin 48v màn athena pro",
+      "ranges": "0-10% → 0.30V hết pin | 11-25% → 0.33V pin sắp hết | 26-40% → 0.35V 1 vạch pin | 41-60% → 0.37V 2 vạch pin | 61-80% → 0.39V 3 vạch pin | 81-100% → 0.41V 4 vạch pin",
+      "entries": [
+        {"s": 0,  "e": 10,  "v": 0.30},
+        {"s": 11, "e": 25,  "v": 0.33},
+        {"s": 26, "e": 40,  "v": 0.35},
+        {"s": 41, "e": 60,  "v": 0.37},
+        {"s": 61, "e": 80,  "v": 0.39},
+        {"s": 81, "e": 100,  "v": 0.41}
+      ]
+    },
+    {
       "name": "Màn Xe Athena Pro 60v",
       "subtitle": "dùng cho pin 60v màn athena pro",
       "ranges": "0-10% → 0.10V hết pin | 11-25% → 0.44V pin sắp hết | 26-40% → 0.47V 1 vạch pin | 41-60% → 0.50V 2 vạch pin | 61-80% → 0.53V 3 vạch pin | 81-100% → 0.56V 4 vạch pin",
