@@ -28,8 +28,8 @@
     },
     {
       "name": "Màn Xe XLD4",
-      "subtitle": "dùng cho pin 26V màn xld5",
-      "ranges": "0-25% → 1.48V 1 vạch pin | 26-55% → 1.53V 2 vạch pin | 55-70% → 1.58V 3 vạch pin | 71-85% → 1.60V 4 vạch pin | 86-100% → 1.75V 5 vạch pin",
+      "subtitle": "dùng cho pin 26V màn xld4",
+      "ranges": "0-25% → 2.1V 1 vạch pin | 26-55% → 2.2V 2 vạch pin | 55-70% → 2.3V 3 vạch pin | 71-85% → 2.35V 4 vạch pin | 86-100% → 2.4V 5 vạch pin",
       "entries": [
         {"s": 0,  "e": 25,  "v": 2.1},
         {"s": 26, "e": 55,  "v": 2.2},
